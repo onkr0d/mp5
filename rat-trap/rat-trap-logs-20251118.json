@@ -1,0 +1,39 @@
+{
+  "request_number": 1,
+  "timestamp": "2025-11-18 14:28:53.962",
+  "method": "GET",
+  "http_version": "HTTP/1.1",
+  "protocol_version": "HTTP/1.0",
+  "request_line": "GET / HTTP/1.1",
+  "server_version": "BaseHTTP/0.6",
+  "command": "GET",
+  "path": {
+    "raw": "/",
+    "scheme": "",
+    "netloc": "",
+    "path": "/",
+    "params": "",
+    "query": "",
+    "fragment": "",
+    "query_parameters": {}
+  },
+  "client": {
+    "ip": "127.0.0.1",
+    "port": 54264,
+    "address": "127.0.0.1:54264"
+  },
+  "headers": {
+    "Host": "561696d01e01.ngrok-free.app",
+    "User-Agent": "node",
+    "Accept": "*/*",
+    "Accept-Encoding": "br, gzip, deflate",
+    "Accept-Language": "*",
+    "Sec-Fetch-Mode": "cors",
+    "X-Forwarded-For": "54.82.118.95",
+    "X-Forwarded-Host": "561696d01e01.ngrok-free.app",
+    "X-Forwarded-Proto": "https",
+    "X-Vercel-Id": "iad1::2dz7v-1763494132797-3ccf37ff7994"
+  },
+  "headers_raw": "Host: 561696d01e01.ngrok-free.app\nUser-Agent: node\nAccept: */*\nAccept-Encoding: br, gzip, deflate\nAccept-Language: *\nSec-Fetch-Mode: cors\nX-Forwarded-For: 54.82.118.95\nX-Forwarded-Host: 561696d01e01.ngrok-free.app\nX-Forwarded-Proto: https\nX-Vercel-Id: iad1::2dz7v-1763494132797-3ccf37ff7994\n\n"
+}
+,
